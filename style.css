@@ -1,0 +1,174 @@
+
+/* =================================
+   1. GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111318;
+    color: #F5F5F5;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. HEADER
+================================= */
+
+header {
+    text-align: center;
+    padding: 90px 20px 55px;
+    background: linear-gradient(
+        180deg,
+        #1B2029,
+        #111318
+    );
+    border-bottom: 1px solid #292F3A;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #60A5FA;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    color: #D1D5DB;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #60A5FA;
+}
+
+/* =================================
+   4. MAIN CONTENT
+================================= */
+
+main {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+section {
+    background-color: #1B2029;
+    border: 1px solid #292F3A;
+    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 25px;
+    transition: border-color 0.3s ease;
+}
+
+section:hover {
+    border-color: #60A5FA;
+}
+
+section h2 {
+    color: #60A5FA;
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+}
+
+section p {
+    color: #C5CBD5;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   5. SKILLS LIST
+================================= */
+
+ul {
+    padding-left: 25px;
+    color: #C5CBD5;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* =================================
+   6. LINKS
+================================= */
+
+a {
+    transition: color 0.3s ease;
+}
+
+section a {
+    color: #60A5FA;
+    text-decoration: none;
+}
+
+section a:hover {
+    color: #93C5FD;
+}
+
+/* =================================
+   7. FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid #292F3A;
+    color: #929BAA;
+    font-size: 0.9rem;
+}
+
+/* =================================
+   8. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 60px 15px 40px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    main {
+        margin: 35px auto;
+        padding: 0 15px;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+}
