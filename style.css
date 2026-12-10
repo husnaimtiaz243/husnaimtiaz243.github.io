@@ -172,3 +172,131 @@ footer {
         font-size: 1.4rem;
     }
 }
+
+
+/* =================================
+   9. PROFESSIONAL HERO SECTION
+================================= */
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 15px;
+}
+
+.hero-label {
+    color: #60A5FA;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+header h1 span {
+    color: #60A5FA;
+}
+
+.hero-content h2 {
+    color: #D1D5DB;
+    font-size: clamp(1.2rem, 3vw, 1.7rem);
+    font-weight: 400;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    color: #929BAA;
+    max-width: 680px;
+    margin: 0 auto 30px;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+/* =================================
+   10. HERO BUTTONS
+================================= */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.button-primary {
+    background-color: #60A5FA;
+    color: #111318;
+    border: 1px solid #60A5FA;
+}
+
+.button-primary:hover {
+    background-color: #93C5FD;
+    transform: translateY(-3px);
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: #60A5FA;
+    border: 1px solid #60A5FA;
+}
+
+.button-secondary:hover {
+    background-color: #60A5FA;
+    color: #111318;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   11. HERO NAVIGATION
+================================= */
+
+header nav {
+    margin-top: 35px;
+}
+
+/* =================================
+   12. MOBILE HERO DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .hero-content {
+        padding: 20px 5px;
+    }
+
+    .hero-label {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 240px;
+        text-align: center;
+    }
+}
